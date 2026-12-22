@@ -1,0 +1,23 @@
+# 系统与临时文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+desktop.ini
+
+# Office 临时文件
+~$*
+*.tmp
+
+# 常见压缩与大文件（如需入库请用 -f 强制添加）
+*.zip
+*.7z
+*.rar
+*.iso
+*.mp4
+
+# 密钥与凭据
+*.key
+*.pem
+*.p12
+.env
